@@ -61,8 +61,8 @@ travel-planner/
 Откройте приложение в браузере (например, http://localhost/travel-planner).
 
 ## Скриншоты
-https://screenshots/main.png
-https://screenshots/route.png
+screenshots/main.png
+screenshots/route.png
 
 ## Ограничения
 Для работы приложения требуется локальный веб-сервер с поддержкой PHP и MySQL. Данные хранятся на сервере.
